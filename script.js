@@ -70,18 +70,15 @@ function draw() {
     text("Finding Home", width / 2, height / 2 - 60)
     textSize(15);
     text("Use the arrow keys or WASD to move. Press space to jump.", width / 2, height / 2 + 50);
+    
+    if (button.mouse.presses()) {
+      console.log("Button Pressed");
+      home_boj.pos = { x: -100, y: -100 };
+      home_boj.collider = 's';
+      screen21();
+      screen = 21;
+    }
   }
-  
-  // Check button press after drawing
-  if (screen == 1 && button.mouse.presses()) {
-    console.log("Button Pressed");
-    home_boj.pos = { x: -100, y: -100 };
-    home_boj.collider = 's';
-    screen21();
-    screen = 21;
-  }
-  
-  if (screen == 1) {
   if (screen == 21) {
     bojNoEscape();
     bojMove21();
@@ -157,11 +154,11 @@ function homeScreen() {
   background(200);
   textSize(20);
   button = new Sprite(width / 2, height / 2 + 100, 100, 50, "s");
-  button.color = color(0);
-  button.stroke = color(255);
+  button.color = '0';
+  button.stroke = 'white';
   button.strokeWeight = 2;
   button.text = "GO!";
-  button.textColor = color(255);
+  button.textColor = 'white';
   home_boj = new Sprite(0, 450, "d");
   home_boj.img = boj_right;
 }
