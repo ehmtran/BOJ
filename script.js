@@ -62,6 +62,7 @@ function setup() {
 /* DRAW LOOP REPEATS */
 function draw() {
   if (screen == 1) {
+
     if (button.mouse.presses()) {
       console.log("Button Pressed");
       home_boj.pos = { x: -100, y: -100 };
@@ -75,10 +76,11 @@ function draw() {
     textSize(60);
     text("Boj", width / 2, height / 2 - 100);
     textSize(20);
-    text("Finding Home", width / 2, height / 2 - 60)
+    text("Finding Home", width / 2, height / 2 - 60);
     textSize(15);
     text("Use the arrow keys or WASD to move. Press space to jump.", width / 2, height / 2 + 50);
   }
+
   if (screen == 21) {
     bojNoEscape();
     bojMove21();
