@@ -1,4 +1,23 @@
-# Game Jam Starter Code
+# Boj: Finding Home
+
+## A Brief(ish) Description
+BOJ: Finding Home follows Boj, a blob of jelly, through 4 increasingly difficult levels of platformer (though in actuality it's quite simple) where he "collects" his friends along the way. His friends give him powers, which are needed to complete the level, all the way until he reaches the "end" where he can finally go home surrounded by all of his loved ones.
+
+Boj initially started as a project for GWC's SIP for game development and design that I participated in during the summer of 2024, but over the years, he became something much more special.
+
+What started as just a game that would follow the general theme and completion requirements, the message and meaning of the game developed into something more like it being a game that highlights the importance of family and friends as a support system in one's life.
+
+While Boj: Finding Home is now broken (I've tried to fix it multiple times... asked my CS upperclassman, my coworker who has been in the CS field for many years, chat GPT, replit's agent, google :(... and I still have no idea what broke), I'm on a mission to remake it.
+
+Stay tuned for the upgraded version that I'll be calling BOJ: The Way Home ;)
+
+P.S. All art was made by my friend! I just coded. :)
+
+-----
+
+### NOTE: Below is the description and base for the project we were to develop.
+
+## Game Jam Starter Code
 This is a place for you to start building your Game Jam Project!
 
 ### Project Requirements
